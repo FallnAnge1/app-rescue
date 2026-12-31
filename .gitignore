@@ -1,0 +1,6 @@
+/outputs/
+/src/*
+!/src/*.cs
+!/src/*.ps1
+!/src/App.ico
+!/src/App.manifest
